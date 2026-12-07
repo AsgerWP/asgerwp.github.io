@@ -1,4 +1,6 @@
-# Your Name
+# Asger Waagepetersen
+
+<img src="portrait.jpg" alt="Portrait of Your Name" width="180">
 
 I’m a PhD student in mathematical statistics at University Name.
 I study [the statistical question you work on].

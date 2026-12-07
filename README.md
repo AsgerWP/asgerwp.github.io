@@ -2,8 +2,10 @@
 
 <img src="portrait.jpg" alt="Portrait of Your Name" width="180">
 
-I’m a PhD student in mathematical statistics at University Name.
+I’m a PhD student in the Statistics and Probability Theory section of the Department of Mathematical Sciences at the University of Copenhagen. 
 I study [the statistical question you work on].
+
+Feel free to reach out!
 
 [aw@math.ku.dk](aw@math.ku.dk)
 
@@ -14,5 +16,5 @@ I study [the statistical question you work on].
 
 ## Talks
 
-- **Title of your talk**  
-  Seminar or conference name, Month Year. [Slides (PDF)](DSTS_Talk_AW_AR (1).pdf)
+- **Outcome-adapted Automatic Debiased Machine Learning**  
+  DSTS/DSBS Two-Day Meeting, November 2026. [Slides (PDF)](DSTS_Talk_AW_AR (1).pdf)

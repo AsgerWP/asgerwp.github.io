@@ -15,4 +15,4 @@ I study [the statistical question you work on].
 ## Talks
 
 - **Title of your talk**  
-  Seminar or conference name, Month Year. [Slides (PDF)](seminar-slides.pdf)
+  Seminar or conference name, Month Year. [Slides (PDF)](DSTS_Talk_AW_AR (1).pdf)

@@ -17,5 +17,8 @@ Feel free to reach out!
 
 ## Talks
 
+- **Beyond Optimal Scaling: Adaptive High-Dimensional Sub-Cauchy Sampling via Geometry Matching**  
+  IMS International Conference on Statistics and Data Science (ICSDS), December 2026. [Slides (PDF)]
+  
 - **Outcome-adapted Automatic Debiased Machine Learning**  
   DSTS/DSBS Two-Day Meeting, November 2026. [Slides (PDF)](DSTS_Talk_AW_AR (1).pdf)

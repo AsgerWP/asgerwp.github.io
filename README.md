@@ -12,7 +12,7 @@ Feel free to reach out!
 
 ## Preprints
 
-- **[Outcome-adapted Automatic Debiased Machine Learning]([PASTE-PREPRINT-URL-HERE](https://arxiv.org/abs/2607.03351v1))**  
+- **[Outcome-adapted Automatic Debiased Machine Learning]((https://arxiv.org/abs/2607.03351v1))**  
   Asger Waagepetersen, Asbjørn Risom, Niels Richard Hansen, Anton Rask Lundborg. 2026.
 
 ## Talks

@@ -1,6 +1,6 @@
 # Asger Waagepetersen
 
-<img src="portrait.jpeg" alt="Asger Waagepetersen" width="180">
+<img src="portrait.jpeg" alt="Asger Waagepetersen" width="200">
 
 I’m a PhD student in computational statistics at the University of Copenhagen.
 I study Markov chain Monte Carlo (MCMC) methods in heavy-tailed and high-dimensional settings.

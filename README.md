@@ -1,6 +1,6 @@
 # Asger Waagepetersen
 
-<img src="portrait.jpg" alt="Portrait of Your Name" width="180">
+<img src="portrait.jpeg" width="180">
 
 I’m a PhD student in the Statistics and Probability Theory section of the Department of Mathematical Sciences at the University of Copenhagen. My supervisor is Jun Yang. 
 

@@ -1,21 +1,20 @@
 # Asger Waagepetersen
 
-<img src="portrait.jpeg" width="180">
+<img src="portrait.jpeg" alt="Asger Waagepetersen" width="180">
 
-I’m a PhD student in the Statistics and Probability Theory section of the Department of Mathematical Sciences at the University of Copenhagen. My supervisor is Jun Yang. 
+I’m a PhD student in computational statistics at the University of Copenhagen.
+I study Markov chain Monte Carlo (MCMC) methods in heavy-tailed and high-dimensional settings.
 
-My research is in computational statistics, and I am particularly interested in MCMC methods in heavy-tailed and high-dimensional settings. 
+I’m part of the Statistics and Probability Theory section in the Department of Mathematical Sciences, where my supervisor is [Jun Yang](https://jun.sites.ku.dk/).
 
-Feel free to reach out!
-
-[aw@math.ku.dk](aw@math.ku.dk)
+Feel free to reach out at [aw@math.ku.dk](mailto:aw@math.ku.dk).
 
 ## Preprints
 
-- **[Outcome-adapted Automatic Debiased Machine Learning]((https://arxiv.org/abs/2607.03351v1))**  
-  Asger Waagepetersen, Asbjørn Risom, Niels Richard Hansen, Anton Rask Lundborg. 2026.
+- **[Outcome-adapted Automatic Debiased Machine Learning](https://arxiv.org/abs/2607.03351)**  
+  Asger Waagepetersen, Asbjørn Risom, Niels Richard Hansen, and Anton Rask Lundborg. 2026.
 
 ## Talks
-  
+
 - **Outcome-adapted Automatic Debiased Machine Learning**  
-  DSTS/DSBS Two-Day Meeting, November 2026. [Slides (PDF)](DSTS_Talk_AW_AR (1).pdf)
+  DSTS/DSBS Two-Day Meeting, November 2026. [Slides (PDF)](DSTS_Talk_AW_AR%20%281%29.pdf)

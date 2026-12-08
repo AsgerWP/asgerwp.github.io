@@ -2,7 +2,8 @@
 
 <img src="portrait.jpg" alt="Portrait of Your Name" width="180">
 
-I’m a PhD student in the Statistics and Probability Theory section of the Department of Mathematical Sciences at the University of Copenhagen. 
+I’m a PhD student in the Statistics and Probability Theory section of the Department of Mathematical Sciences at the University of Copenhagen. My supervisor is Jun Yang. 
+
 I study [the statistical question you work on].
 
 Feel free to reach out!

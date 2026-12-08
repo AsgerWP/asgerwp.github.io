@@ -1,7 +1,5 @@
 # Asger Waagepetersen
 
-<img src="portrait.jpg" alt="Portrait of Your Name" width="180">
-
 I’m a PhD student in the Statistics and Probability Theory section of the Department of Mathematical Sciences at the University of Copenhagen. My supervisor is Jun Yang. 
 
 My research is in computational statistics, and I am particularly interested in MCMC methods in heavy-tailed and high-dimensional settings. 

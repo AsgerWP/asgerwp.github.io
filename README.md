@@ -11,6 +11,10 @@ Feel free to reach out at [aw@math.ku.dk](mailto:aw@math.ku.dk).
 
 ## Preprints
 
+
+- **[Beyond Optimal Scaling: Adaptive High-dimensional Sub-Cauchy Sampling via Geometry Matching](https://arxiv.org/abs/2612.18524)**  
+  Asger Waagepetersen, Sanket Agrawal, Gareth O. Roberts, and Jun Yang. 2026.
+  
 - **[Outcome-adapted Automatic Debiased Machine Learning](https://arxiv.org/abs/2607.03351)**  
   Asger Waagepetersen, Asbjørn Risom, Niels Richard Hansen, and Anton Rask Lundborg. 2026.
 

@@ -9,6 +9,8 @@ I’m part of the Statistics and Probability Theory section in the Department of
 
 Feel free to reach out at [aw@math.ku.dk](mailto:aw@math.ku.dk).
 
+In July 2027 there will be a workshop on MCMC and AI in Copenhagen (https://sites.google.com/view/ku-mcmc27)
+
 ## Preprints
 
 

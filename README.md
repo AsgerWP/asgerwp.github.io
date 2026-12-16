@@ -9,7 +9,7 @@ I’m part of the Statistics and Probability Theory section in the Department of
 
 Feel free to reach out at [aw@math.ku.dk](mailto:aw@math.ku.dk).
 
-Announcement: In July 2027, we are organizing the Copenhagen workshop on Monte Carlo methods and AI [Link to conference website](https://sites.google.com/view/ku-mcmc27).
+ANNOUNCEMENT: In July 2027, we are organizing the Copenhagen workshop on Monte Carlo methods and AI [Link to conference website](https://sites.google.com/view/ku-mcmc27).
 
 ## Preprints
 

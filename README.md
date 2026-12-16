@@ -20,5 +20,8 @@ Feel free to reach out at [aw@math.ku.dk](mailto:aw@math.ku.dk).
 
 ## Talks
 
+- **Beyond Optimal Scaling: Adaptive High-dimensional Sub-Cauchy Sampling via Geometry Matching**  
+  IMS International Conference on Statistics and Data Science, December 2026. [Slides (PDF)](Asger_ICSDS_Talk_final-3.pdf)
+
 - **Outcome-adapted Automatic Debiased Machine Learning**  
   DSTS/DSBS Two-Day Meeting, November 2026. [Slides (PDF)](DSTS_Talk_AW_AR%20%281%29.pdf)
